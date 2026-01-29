@@ -97,7 +97,7 @@ make test-coverage
 
 <img src="images/main_file_coverage.png" alt="Reporte de Cobertura del Archivo Principal" width="600"/>
 
-...
+..
 
 ---
 
