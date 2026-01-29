@@ -29,7 +29,17 @@ def test_foo():
     (
         Item("Backstage passes to a TAFKAL80ETC concert", 5, 50),Item("foo", 4, 50),
     ),
+    (
+        Item("Backstage passes to a TAFKAL80ETC concert", -1, 50),Item("foo", -2, 0),
+    ),
+    (
+        Item("Foo", -1, 1),Item("foo", -2, 0),
+    ),
+    (
+        Item("Foo", -1, 0),Item("foo", -2, 0),
+    ),
 ]
+ 
 )
 def test_update_item(item, expected_output):
     gilded_rose = GildedRose([item])
