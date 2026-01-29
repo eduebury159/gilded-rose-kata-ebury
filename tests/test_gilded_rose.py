@@ -1,4 +1,4 @@
-from gilded_rose import GildedRose, Item
+from gilded_rose import GildedRose, Item, AgedBrie, BackstagePasses, Sulfuras, RegularItem
 import pytest
 
 def test_foo():
@@ -9,43 +9,43 @@ def test_foo():
 
 @pytest.mark.parametrize("item,expected_output",[
     (
-        Item("Aged Brie", 0, 0),Item("foo", -1, 2),
+        AgedBrie(0, 0),AgedBrie(-1, 2),
     ),
     (
-        Item("Aged Brie", 1, 50),Item("foo", 0, 50),
+        AgedBrie(1, 50),AgedBrie(0, 50),
     ),
     (
-        Item("Aged Brie", 1, 0),Item("foo", 0, 1),
+        AgedBrie(1, 0),AgedBrie(0, 1),
     ),
     (
-        Item("Backstage passes to a TAFKAL80ETC concert", 15, 0),Item("foo", 14, 1),
+        BackstagePasses(15, 0),BackstagePasses(14, 1),
     ),
     (
-        Item("Backstage passes to a TAFKAL80ETC concert", 10, 0),Item("foo", 9, 2),
+        BackstagePasses(10, 0),BackstagePasses(9, 2),
     ),
     (
-        Item("Backstage passes to a TAFKAL80ETC concert", 5, 0),Item("foo", 4, 3),
+        BackstagePasses(5, 0),BackstagePasses(4, 3),
     ),
     (
-        Item("Backstage passes to a TAFKAL80ETC concert", 5, 50),Item("foo", 4, 50),
+        BackstagePasses(5, 50),BackstagePasses(4, 50),
     ),
     (
-        Item("Backstage passes to a TAFKAL80ETC concert", -1, 50),Item("foo", -2, 0),
+        BackstagePasses(-1, 50),BackstagePasses(-2, 0),
     ),
     (
-        Item("Foo", -1, 1),Item("foo", -2, 0),
+        RegularItem("Foo", -1, 1),RegularItem("foo", -2, 0),
     ),
     (
-        Item("Foo", -1, 0),Item("foo", -2, 0),
+        RegularItem("Foo", -1, 0),RegularItem("foo", -2, 0),
     ),
     (
-        Item("Foo", 0, 2),Item("foo", -1, 0),
+        RegularItem("Foo", 0, 2),RegularItem("foo", -1, 0),
     ),
     (
-        Item("Sulfuras, Hand of Ragnaros", 0, 2),Item("foo", 0, 2),
+        Sulfuras(0, 2),Sulfuras(0, 2),
     ),
     (
-        Item("Sulfuras, Hand of Ragnaros", -1, 2),Item("foo", -1, 2),
+        Sulfuras(-1, 2),Sulfuras(-1, 2),
     ),
 ]
  
