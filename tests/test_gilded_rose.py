@@ -38,6 +38,15 @@ def test_foo():
     (
         Item("Foo", -1, 0),Item("foo", -2, 0),
     ),
+    (
+        Item("Foo", 0, 2),Item("foo", -1, 0),
+    ),
+    (
+        Item("Sulfuras, Hand of Ragnaros", 0, 2),Item("foo", 0, 2),
+    ),
+    (
+        Item("Sulfuras, Hand of Ragnaros", -1, 2),Item("foo", -1, 2),
+    ),
 ]
  
 )
@@ -47,3 +56,6 @@ def test_update_item(item, expected_output):
 
     assert item.sell_in == expected_output.sell_in
     assert item.quality == expected_output.quality
+
+    print(item)
+
